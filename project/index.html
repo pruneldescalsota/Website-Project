@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="en">  
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mutya Hotel</title>
+    <link rel="stylesheet" href="stylesheet.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css" integrity="sha512-Evv84Mr4kqVGRNSgIGL/F/aIDqQb7xQ2vcrdIwxfjThSH8CSR7PBEakCr51Ck+w+/U6swU2Im1vVX0SVk9ABhg==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link
+    href="https://cdn.jsdelivr.net/npm/remixicon@4.5.0/fonts/remixicon.css"
+    rel="stylesheet"/>
+    <link rel="icon" href="images/android-chrome-512x512.png" type="image/x-icon">
+</head>
+<body>
+    <header>
+        <input type="checkbox" name="" id="menu-chk">
+        <img src="images/logo.png" alt="" style="height: 50px; margin-left: 20px;">
+        <div class="logo"><h1>Mutya Hotel</h1></div>
+        <div class="search-box">
+            <form action="">
+                <input type="text" name="search" id="chk1" placeholder="Search here...">
+                <button type="submit"><i class="fa-solid fa-magnifying-glass"></i></button>
+            </form>
+        </div>
+        <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="room.html">Rooms</a></li> 
+            <li><a href="gallery.html">Gallery</a></li>
+            <li><a href="contact.html">Contact</a></li>
+            <li><a href="loginform.html">Login</a></li>
+        </ul>
+        <div class="menu">
+            <label for="menu-chk" aria-label="Toggle Menu">
+                <i class="fa-solid fa-bars"></i>
+            </label>
+        </div>
+    </header>
+    <div class="hero">
+        <div class="hero-text">
+            <h1>Welcome to </h1> 
+            <h1>Mutya Hotel</h1>
+            <p>Your comfort is our priority.</p>
+            <a href="booking.html" class="btn">Book Now</a>
+        </div>
+    </div>
+    <section class="about">
+        <div class="about-container">
+            <div class="about-text">
+                <h2>About Us</h2>
+                <p>
+                    At Mutya Hotel, we are dedicated to providing a comfortable and seamless booking experience for all our guests.
+                    Whether you're traveling for business or leisure, our easy-to-use reservation system ensures you can find and book the perfect room for your stay.
+                    Our friendly staff is always here to assist you, ensuring your time with us is enjoyable and stress-free.
+                    With a range of amenities and a convenient location, we strive to make every stay memorable. Book with us today and experience hospitality at its best!
+                </p>
+            </div>
+            <div class="about-image">
+                <img src="images/about.jpg" alt="">
+            </div>
+        </div>
+    </section>
+    <section class="services">
+        <h2>Our Services</h2>
+        <div class="service-container">
+            <div class="service-item">
+                <a class="fa-solid fa-bed" aria-label="Luxury Rooms"></a>
+                <h3>Luxury Rooms</h3>
+                <p>Experience the best in comfort and style with our luxurious rooms designed for relaxation.</p>
+            </div>
+            <div class="service-item">
+                <a class="fa-solid fa-utensils" aria-label="Fine Dining"></a>
+                <h3>Fine Dining</h3>
+                <p>Enjoy gourmet meals prepared by world-class chefs in our elegant dining spaces.</p>
+            </div>
+            <div class="service-item">
+                <a class="fa-solid fa-spa" aria-label="Spa and Wellness"></a>
+                <h3>Spa & Wellness</h3>
+                <p>Relax and rejuvenate with our premium spa and wellness services.</p>
+            </div>
+        </div>
+    </section>
+    <section class="room-list">
+        <h2>Our Rooms</h2>
+        <div class="room-container">
+            <div class="room-item">
+                <img src="images/rooms/room1.jpg" alt="">
+                <h3>Deluxe Room</h3>
+                <p>Experience luxury and comfort in our spacious deluxe rooms.</p>
+                <p class="price">₱2,600/night</p>
+                <a href="booking.html" class="btn">Book Now</a>
+            </div>
+            <div class="room-item">
+                <img src="images/rooms/room2.jpg" alt="">
+                <h3>Suite Room</h3>
+                <p>Enjoy the ultimate relaxation in our premium suite rooms.</p>
+                <p class="price">₱800/night</p>
+                <a href="booking.html" class="btn">Book Now</a>
+            </div>
+            <div class="room-item">
+                <img src="images/rooms/room3.jpg" alt="">
+                <h3>Standard Room</h3>
+                <p>Perfect for travelers seeking comfort and affordability.</p>
+                <p class="price">₱1,200/night</p>
+                <a href="booking.html" class="btn">Book Now</a>
+            </div>
+        </div>
+        <div class="room-btn">
+            <a href="room.html" class="btn">View All Rooms</a>
+         </div>
+    </section>
+    <section class="gallery">
+        <div class="gallery-header">
+            <h2>Our Gallery</h2>
+        </div>
+        <div class="gallery-container">
+            <div class="gallery-item">
+                <img src="images/gallery/luxury_room.jpg" alt="">
+                <p>Luxurious Rooms</p>
+            </div>
+            <div class="gallery-item">
+                <img src="images/gallery/fine_dining.jpg" alt="">
+                <p>Fine Dining</p>
+            </div>
+            <div class="gallery-item">
+                <img src="images/gallery/relaxing_spa.jpg" alt="">
+                <p>Relaxing Spa</p>
+            </div>
+        </div>
+        <div class="gallery-view">
+            <a href="gallery.html" class="btn">View More</a>
+        </div>
+    </section>
+    <section class="client">
+      <div class="client-header">
+          <h2>What Our Clients Say</h2>
+      </div>
+      <div class="client-container">
+          <div class="client-item">
+              <img src="assets/client1.jpg" alt="Client 1">
+              <p>"The booking process was seamless, and the confirmation was instant. I highly recommend Mutya Hotel for hassle-free hotel bookings."</p>
+          </div>
+          <div class="client-item">
+              <img src="assets/client3.jpg" alt="Client 2">
+              <p>"The website provided detailed information about the hotel, including amenities and photos, which helped me make an informed decision."</p>
+          </div>
+          <div class="client-item">
+              <img src="assets/client2.jpg" alt="Client 3">
+              <p>"I was able to book a room within minutes, and the hotel exceeded my expectations. I appreciate Mutya's efficiency and reliability."</p>
+          </div>
+      </div>
+  </section>
+  <footer class="site-footer">
+    <div class="footer-container">
+      <div class="footer-description">
+        <h2><span class="highlight">Mutya Hotel</h2>
+        <p>
+          Mutya Hotel is a premier hotel booking website that offers a seamless and convenient way to
+          find and book accommodations worldwide.
+        </p>
+        <p>
+          With a user-friendly interface and a vast selection of hotels, Royal Hotel aims to provide a
+          stress-free experience for travelers seeking the perfect stay.
+        </p>
+      </div>
+  
+      <div class="footer-links">
+        <div>
+          <h3>Company</h3>
+          <ul>
+            <li>About Us</li>
+            <li>Our Team</li>
+            <li>Blog</li>
+            <li>Book</li>
+            <li>Contact Us</li>
+          </ul>
+        </div>
+        <div>
+          <h3>Legal</h3>
+          <ul>
+            <li>FAQs</li>
+            <li>Terms & Conditions</li>
+            <li>Privacy Policy</li>
+          </ul>
+        </div>
+        <div>
+          <h3>Resources</h3>
+          <ul>
+            <li>Social Media</li>
+            <li>Help Center</li>
+            <li>Partnerships</li>
+          </ul>
+        </div>
+      </div>
+    </div>      
+    <div class="footer-bottom">
+      <p>Copyright @. All rights reserved.</p>
+    </div>
+  </footer>
+</body>
+</html>
